@@ -1,0 +1,21 @@
+Pexels License — справка об источниках фотографий BARBER STUDIO
+Проверено: 14.12.2026
+
+Лицензия: https://www.pexels.com/license/
+Официальная справка:
+https://help.pexels.com/hc/en-us/articles/360042295174-What-is-the-license-of-the-photos-and-videos-on-Pexels
+
+Подтверждение из справки Pexels:
+“All photos and videos uploaded on Pexels are licensed under the Pexels license.
+This means you can use them for free for personal and commercial purposes
+without attribution.”
+
+Материалы встроены в демонстрационный сайт, кадрированы, тонированы
+и перекодированы. Фотографии и личности моделей не используются как знак
+одобрения, рекомендация или подтверждение работы в BARBER STUDIO.
+Портреты иллюстрируют вымышленные профили. Файлы не предназначены для
+самостоятельной продажи или распространения в виде фотостока.
+
+Это краткая справка, а не полный текст лицензии. Условия задаёт Pexels.
+Соответствие имён файлов, ID, авторов и страниц фотографий приведено
+в разделе «Фотографии» в README.md.
